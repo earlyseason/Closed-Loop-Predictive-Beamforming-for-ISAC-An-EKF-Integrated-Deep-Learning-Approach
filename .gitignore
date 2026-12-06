@@ -1,0 +1,10 @@
+# 训练数据、模型权重和仿真输出
+/results/
+*.mat
+*.fig
+
+# MATLAB 编辑器备份和本地实验记录
+*.asv
+*.m~
+/REPRODUCTION_DESIGN.md
+/RESULTS.md
